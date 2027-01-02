@@ -224,7 +224,7 @@ class Git:
         self.set_worktree(worktree or self.ops.getcwd())
 
     def is_git_repository(self, path) -> bool:
-        return is_git_repository(path, self.ops)
+        return is_git_repository(self.ops, path)
 
     def getcwd(self) -> TextType:
         """Return the working directory used by git()"""
