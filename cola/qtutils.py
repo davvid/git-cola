@@ -1103,9 +1103,6 @@ class DockTitleBarWidget(QtWidgets.QFrame):
         self.setAutoFillBackground(True)
         self.label = QtWidgets.QLabel(title, self)
         self.label.setCursor(Qt.OpenHandCursor)
-        font = self.label.font()
-        font.setPointSize(defs.action_text)
-        self.label.setFont(font)
         if hide_title:
             self.label.hide()
 
