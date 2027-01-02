@@ -26,6 +26,10 @@ Usability, bells and whistles
   UTF-16 lenghs differ from their corresponding Python unicode string lengths.
   (`#1702 <https://github.com/git-cola/git-cola/pull/1702>`_)
 
+* The dock widgets titles in the main window now use the same font as the rest
+  of the UI now that the dock title area is taller and aligned across widgets.
+  (`#1703 <https://github.com/git-cola/git-cola/pull/1703>`_)
+
 Fixes
 -----
 * Some of the translations contained missing format strings that could prevent the app
